@@ -1,0 +1,16 @@
+.card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+    margin: 10px 0;
+    padding: 20px;
+}
+
+.form-table th {
+    width: 200px;
+}
+
+.description {
+    color: #666;
+    font-style: italic;
+}
